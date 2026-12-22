@@ -1,0 +1,1445 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>肖宇轩 · 作品集 | Charlie Xiao</title>
+<meta name="description" content="肖宇轩（Charlie Xiao）作品集——短片、短视频、AI 创作与人像摄影。浙江传媒学院 2024 级广播电视编导专业（综艺晚会方向），求职方向：品牌创意内容/视频制作/AI 创作。">
+<meta name="color-scheme" content="light">
+<!--
+  内容编辑提示（改前请先复制整个文件夹备份）
+  · 改文字：直接用记事本 / VS Code 打开本文件，Ctrl+F 搜索中文，如「关于我」「红晓」「银杏叶里的冬」。
+  · 改图片：替换 assets/img/ 里的同名文件；或改对应 <img> 的 src 与 width / height。
+  · 加视频：把 mp4 放进 assets/video/，在本文件底部 <script> 的 VIDEOS 里填写相对路径。
+  · 详细步骤：见同目录《内容编辑指南.md》。
+-->
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ============================================================
+   Apple-inspired design tokens
+   Source: awesome-design-md / design-md/apple/DESIGN.md
+   ============================================================ */
+:root{
+  --blue:#0066cc;
+  --blue-focus:#0071e3;
+  --blue-dark:#2997ff;
+  --ink:#1d1d1f;
+  --muted:#7a7a7a;
+  --muted-80:#333333;
+  --white:#ffffff;
+  --parchment:#f5f5f7;
+  --pearl:#fafafc;
+  --tile-1:#272729;
+  --tile-2:#2a2a2c;
+  --tile-3:#252527;
+  --black:#000000;
+  --soft:#f0f0f0;
+  --hairline:#e0e0e0;
+  --on-dark-muted:#cccccc;
+  --r-sm:8px;
+  --r-md:11px;
+  --r-lg:18px;
+  --r-pill:9999px;
+  --font-display:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro SC","Helvetica Neue","PingFang SC","Hiragino Sans GB","Segoe UI","Microsoft YaHei",sans-serif;
+  --font-text:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue","PingFang SC","Hiragino Sans GB","Segoe UI","Microsoft YaHei",sans-serif;
+  --gutter:clamp(20px,4vw,48px);
+  --container:1200px;
+  --section:clamp(72px,9vw,128px);
+  --ease:cubic-bezier(.25,.1,.25,1);
+  --shadow-product:3px 5px 30px rgba(0,0,0,.22);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink);font-family:var(--font-text);font-size:17px;line-height:1.47;letter-spacing:-.01em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,h4,p,figure,dl,dd{margin:0}
+ul{margin:0;padding:0;list-style:none}
+a{color:var(--blue);text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+[hidden]{display:none !important}
+::selection{background:#0071e3;color:#fff}
+:focus-visible{outline:2px solid var(--blue-focus);outline-offset:3px;border-radius:6px}
+
+.container{width:min(100% - (var(--gutter) * 2), var(--container));margin-inline:auto}
+.skip-link{position:fixed;left:16px;top:-60px;z-index:200;background:var(--ink);color:#fff;padding:10px 18px;border-radius:var(--r-pill);font-size:14px;transition:top .2s}
+.skip-link:focus{top:12px}
+
+/* ---------- global nav (black, 44px) ---------- */
+.globalnav{position:sticky;top:0;z-index:80;height:44px;background:var(--black);color:#fff}
+.globalnav-inner{width:min(100% - (var(--gutter) * 2), var(--container));margin-inline:auto;height:44px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:inline-flex;align-items:baseline;gap:10px;color:#f5f5f7;font-size:14px;font-weight:600;letter-spacing:.01em;white-space:nowrap}
+.brand-en{font-size:11px;font-weight:400;color:#86868b;letter-spacing:.1em;text-transform:uppercase;font-style:italic}
+.global-links{display:flex;align-items:center;gap:28px}
+.global-links a{position:relative;color:rgba(255,255,255,.8);font-size:12px;letter-spacing:.02em;transition:color .2s}
+.global-links a:hover{color:#fff}
+.global-links a.is-active{color:#fff}
+.global-links a.is-active::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1.5px;border-radius:2px;background:#f5f5f7}
+.nav-toggle{display:none;align-items:center;gap:6px;color:#f5f5f7;font-size:12px;min-height:44px;letter-spacing:.04em}
+
+/* ---------- buttons & links ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:12px 24px;border-radius:var(--r-pill);font-family:var(--font-text);font-size:16px;font-weight:400;line-height:1;letter-spacing:0;transition:transform .2s var(--ease),background-color .2s,color .2s;white-space:nowrap}
+.btn--primary{background:var(--blue);color:#fff}
+.btn--primary:hover{background:var(--blue-focus)}
+.btn--ghost{border:1px solid var(--blue);color:var(--blue);background:transparent}
+.btn--ghost:hover{background:rgba(0,102,204,.06)}
+.btn:active{transform:scale(.95)}
+.link{display:inline-flex;align-items:center;gap:4px;min-height:44px;font-size:16px;color:var(--blue);line-height:1.2}
+.link:hover{text-decoration:underline}
+.link .arrow{transition:transform .25s var(--ease)}
+.link:hover .arrow{transform:translateX(3px)}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:rgba(210,210,215,.64);color:var(--ink);font-size:18px;line-height:1;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:transform .2s var(--ease),background-color .2s;flex:none}
+.icon-btn:hover{background:rgba(210,210,215,.9)}
+.icon-btn:active{transform:scale(.95)}
+.icon-btn:disabled{opacity:.28;cursor:default;pointer-events:none}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;isolation:isolate;background:var(--white);padding:clamp(48px,6.5vw,88px) 0 clamp(44px,5vw,64px)}
+.hero > .container{position:relative;z-index:1}
+.hero-canvas{position:absolute;inset:0;z-index:0;display:block;width:100%;height:100%;opacity:0;pointer-events:none;filter:blur(6px) saturate(.65);transform:scale(1.03);transition:opacity 1.4s var(--ease);will-change:opacity;-webkit-mask-image:linear-gradient(to right,transparent 0%,transparent 28%,#000 56%);mask-image:linear-gradient(to right,transparent 0%,transparent 28%,#000 56%)}
+.hero-canvas.is-ready{opacity:.40}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);gap:clamp(24px,5vw,64px);align-items:center}
+.eyebrow{margin:0;font-size:12px;font-weight:600;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;line-height:1.4}
+.hero-copy .eyebrow{padding-left:2px}
+.hero h1{margin-top:18px;font-family:var(--font-display);font-size:clamp(64px,10.5vw,132px);font-weight:600;line-height:.98;letter-spacing:.02em;color:var(--ink)}
+.hero-en{margin-top:14px;font-family:var(--font-display);font-size:clamp(20px,2.1vw,28px);font-style:italic;font-weight:400;line-height:1.2;letter-spacing:0;color:var(--muted)}
+.hero-role{margin-top:30px;font-size:15px;font-weight:600;letter-spacing:.02em;color:var(--ink)}
+.hero-lead{margin-top:12px;max-width:31em;font-size:clamp(17px,1.55vw,21px);line-height:1.6;color:#424245}
+.hero-cta{margin-top:34px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
+.hero-visual{display:flex;align-items:flex-end;justify-content:center}
+.hero-visual img{width:min(100%,500px);height:auto;filter:drop-shadow(3px 5px 30px rgba(0,0,0,.18));aspect-ratio:3/4;object-fit:contain;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 84%,rgba(0,0,0,.45) 94%,transparent 100%),linear-gradient(to right,transparent 0%,rgba(0,0,0,.3) 5%,#000 16%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,#000 0%,#000 84%,rgba(0,0,0,.45) 94%,transparent 100%),linear-gradient(to right,transparent 0%,rgba(0,0,0,.3) 5%,#000 16%);mask-composite:intersect}
+.hero-specs{margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--hairline)}
+.hero-specs a{display:flex;flex-direction:column;gap:6px;padding:22px 0 4px;color:var(--ink);transition:color .2s}
+.hero-specs a + a{padding-left:clamp(16px,3vw,32px);border-left:1px solid var(--hairline)}
+.hero-specs a:hover{color:var(--blue)}
+.hero-specs .num{font-size:11px;font-weight:600;letter-spacing:.14em;color:var(--muted);font-variant-numeric:tabular-nums}
+.hero-specs .name{font-size:clamp(15px,1.4vw,18px);font-weight:600;letter-spacing:-.01em}
+.hero-specs .en{font-size:12px;color:var(--muted);font-style:italic}
+
+/* ---------- sections ---------- */
+.section{padding:var(--section) 0;background:var(--white);color:var(--ink);scroll-margin-top:44px}
+.section--parchment{background:var(--parchment)}
+#about{position:relative;isolation:isolate;overflow:hidden}
+#about .section-head{position:relative;isolation:isolate;max-width:none}
+.mark-toast{position:fixed;left:50%;bottom:24px;z-index:300;max-width:calc(100vw - 32px);padding:10px 16px;border-radius:9999px;background:rgba(29,29,31,.92);color:#fff;font-size:13px;line-height:1.4;letter-spacing:0;text-align:center;pointer-events:none;opacity:0;transform:translate(-50%,10px);transition:opacity .25s var(--ease),transform .25s var(--ease);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.mark-toast.is-visible{opacity:1;transform:translate(-50%,0)}
+/* 校标位置/大小：改下面三个变量。--mark-x 越大越往左，--mark-y 越大越往上，--mark-scale 是整体缩放倍数 */
+#about .about-mark{--mark-x:6.5%;--mark-y:16px;--mark-scale:1;content:"";position:absolute;z-index:-1;right:var(--mark-x);bottom:calc(var(--mark-y) - var(--mark-height,98px) * var(--mark-scale) * 0.15);height:calc(var(--mark-height,98px) * var(--mark-scale) * 1.24);width:calc(var(--mark-height,98px) * 3.8238 * var(--mark-scale));background:url("assets/img/school-mark.webp") center / 94% auto no-repeat;filter:blur(2px) saturate(.92);opacity:.20;pointer-events:none;-webkit-mask-image:linear-gradient(to right,#000 0%,#000 calc(var(--mark-reveal, 0) * 106% - 6%),transparent calc(var(--mark-reveal, 0) * 106%));mask-image:linear-gradient(to right,#000 0%,#000 calc(var(--mark-reveal, 0) * 106% - 6%),transparent calc(var(--mark-reveal, 0) * 106%))}
+.section--dark{background:var(--tile-1);color:#fff}
+.section--dark ::selection{background:#2997ff;color:#000}
+.section--dark :focus-visible{outline-color:#2997ff}
+.section-head{max-width:860px;margin-bottom:clamp(40px,5.5vw,72px)}
+.title{margin-top:14px;font-family:var(--font-display);font-size:clamp(36px,5vw,56px);font-weight:600;line-height:1.06;letter-spacing:-.028em}
+.title .en{display:block;margin-top:10px;font-family:var(--font-display);font-size:clamp(16px,1.5vw,22px);font-weight:400;font-style:italic;line-height:1.3;letter-spacing:0;color:var(--muted)}
+.section-lead{margin-top:20px;font-size:clamp(18px,1.9vw,24px);font-weight:400;line-height:1.5;color:#424245;max-width:37em}
+.section--dark .title{color:#fff}
+.section--dark .title .en{color:#a1a1a6}
+.section--dark .section-lead{color:var(--on-dark-muted)}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.about-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 28%;border-radius:var(--r-lg);background:#e8e8ed}
+.about-photo figcaption{margin-top:12px;font-size:13px;color:var(--muted);letter-spacing:0}
+.bio-lead{font-family:var(--font-display);font-size:clamp(21px,2.3vw,28px);font-weight:400;line-height:1.5;letter-spacing:-.015em;color:var(--ink)}
+.facts{margin-top:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px;border-top:1px solid var(--hairline)}
+.facts > div{display:flex;align-items:baseline;gap:14px;padding:14px 0;border-bottom:1px solid var(--hairline);min-width:0}
+.facts dt{flex:none;font-size:12px;letter-spacing:.08em;color:var(--muted);min-width:2.5em}
+.facts dd{font-size:15px;font-weight:600;line-height:1.45}
+.about-cols{margin-top:clamp(36px,4.5vw,56px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px)}
+.subhead{font-family:var(--font-display);font-size:17px;font-weight:600;letter-spacing:-.01em;display:flex;align-items:baseline;gap:10px}
+.subhead .en{font-size:12px;font-weight:400;font-style:italic;color:var(--muted);letter-spacing:0}
+.timeline{margin-top:14px;border-top:1px solid var(--hairline)}
+.timeline li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:13px 0;border-bottom:1px solid var(--hairline);font-size:15px;line-height:1.5}
+.timeline .year{font-size:12px;color:var(--muted);padding-top:3px;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.timeline .what{font-weight:400;color:var(--ink)}
+.timeline .role{display:block;margin-top:2px;font-size:13px;color:var(--muted)}
+
+/* ---------- film projects ---------- */
+.project + .project{margin-top:clamp(72px,8vw,120px);padding-top:clamp(56px,6.5vw,88px);border-top:1px solid var(--hairline)}
+.project-head{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(24px,4.5vw,64px);align-items:center}
+.project--flip .project-head{grid-template-columns:minmax(0,1fr) minmax(0,340px)}
+.project--flip .project-media{order:2}
+#cunpi .project-head{position:relative;isolation:isolate}
+#cunpi .project-head::before{content:"";position:absolute;inset:0;z-index:-1;background:url("assets/img/leather-bg.webp") center/cover no-repeat;filter:blur(5px) saturate(.93) drop-shadow(0 24px 30px rgba(0,0,0,.13));opacity:.22;pointer-events:none;animation:leatherMist 6s ease-in-out infinite}
+@keyframes leatherMist{0%,100%{filter:blur(8px) saturate(.85) drop-shadow(0 20px 24px rgba(0,0,0,.08));opacity:.14}50%{filter:blur(2.5px) saturate(1.02) drop-shadow(0 28px 36px rgba(0,0,0,.18));opacity:.34}}
+@media (prefers-reduced-motion: reduce){#cunpi .project-head::before{animation:none}}
+.poster{display:block;position:relative;border-radius:var(--r-lg);overflow:hidden;background:#e8e8ed;border:1px solid rgba(0,0,0,.06)}
+.poster img{width:100%;height:auto;transition:transform .7s var(--ease)}
+.poster:hover img{transform:scale(1.02)}
+.project-media .caption{margin-top:10px;font-size:12px;color:var(--muted);letter-spacing:.01em}
+.kicker{font-size:11px;font-weight:600;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+.project h3{margin-top:10px;font-family:var(--font-display);font-size:clamp(32px,4vw,50px);font-weight:600;line-height:1.1;letter-spacing:-.028em}
+.roles{margin-top:10px;font-size:14px;font-weight:600;letter-spacing:.02em;color:#6e6e73}
+.project-lead{margin-top:18px;max-width:34em;font-size:clamp(18px,1.8vw,23px);line-height:1.5;color:var(--ink)}
+.chips{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;min-height:30px;padding:7px 14px;border-radius:var(--r-pill);border:1px solid rgba(0,0,0,.06);background:var(--parchment);color:#424245;font-size:12px;line-height:1.3;letter-spacing:0}
+.chips--column{flex-direction:column;align-items:flex-start;gap:6px}
+.section--dark .chip{background:var(--tile-3);border-color:rgba(255,255,255,.1);color:#d2d2d7}
+.project-actions{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
+.synopsis{margin-top:22px;border-top:1px solid var(--hairline);max-width:40em}
+.synopsis summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:48px;padding:10px 0;font-size:14px;font-weight:600;letter-spacing:.01em;color:var(--ink);cursor:pointer}
+.synopsis summary::-webkit-details-marker{display:none}
+.synopsis summary .summary-en{font-weight:400;font-style:italic;color:var(--muted);font-size:12px;margin-left:8px;letter-spacing:0}
+.synopsis summary .plus{position:relative;width:16px;height:16px;flex:none}
+.synopsis summary .plus::before,.synopsis summary .plus::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.5px;background:var(--muted);border-radius:2px;transform:translate(-50%,-50%);transition:transform .3s var(--ease)}
+.synopsis summary .plus::after{transform:translate(-50%,-50%) rotate(90deg)}
+.synopsis[open] summary .plus::after{transform:translate(-50%,-50%) rotate(0deg)}
+.synopsis-body{padding:2px 0 14px;font-size:15px;line-height:1.78;color:#333}
+.synopsis-body p + p{margin-top:12px}
+
+/* ---------- galleries ---------- */
+.gallery{display:grid;gap:16px;margin-top:clamp(24px,3vw,40px)}
+.gallery > figure{min-width:0}
+.gallery--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gallery--2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gallery--4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.thumb{position:relative;display:block;overflow:hidden;border-radius:var(--r-lg);background:#e8e8ed;border:1px solid rgba(0,0,0,.05)}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.thumb:hover img,.thumb:focus-visible img{transform:scale(1.03)}
+.thumb::after{content:"+";position:absolute;top:12px;right:12px;display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:rgba(210,210,215,.64);color:#1d1d1f;font-size:17px;line-height:1;opacity:0;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transform:scale(.9);transition:opacity .25s var(--ease),transform .25s var(--ease)}
+.thumb:hover::after,.thumb:focus-visible::after{opacity:1;transform:scale(1)}
+.thumb--video{aspect-ratio:16/9}
+.thumb--portrait{aspect-ratio:2/3}
+.thumb--landscape{aspect-ratio:3/2}
+.thumb--wide{aspect-ratio:4/3}
+.gallery--rows{margin-top:16px}
+
+/* ---------- short video scroller ---------- */
+.shorts-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px}
+.shorts-head h3{font-family:var(--font-display);font-size:clamp(28px,3.4vw,42px);font-weight:600;line-height:1.1;letter-spacing:-.024em;margin-top:10px}
+.shorts-head .roles{margin-top:10px}
+.scroller-wrap{margin-top:28px}
+.scroller-nav{display:flex;justify-content:flex-end;gap:10px;margin-bottom:14px}
+.scroller{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.scroller::-webkit-scrollbar{display:none}
+.scroller > figure{flex:0 0 clamp(280px,38vw,520px);scroll-snap-align:start;min-width:0}
+.scroller .thumb{aspect-ratio:16/9}
+.scroller .cap{margin-top:10px;font-size:12px;color:var(--muted);letter-spacing:0}
+
+/* ---------- AI section ---------- */
+.ai-project + .ai-project{margin-top:clamp(64px,7vw,104px);padding-top:clamp(48px,5.5vw,72px);border-top:1px solid rgba(255,255,255,.12)}
+.ai-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 16px;margin-bottom:14px}
+.ai-head .idx{font-size:11px;font-weight:600;letter-spacing:.16em;color:#a1a1a6;font-variant-numeric:tabular-nums}
+.ai-head h3{font-family:var(--font-display);font-size:clamp(26px,3.2vw,40px);font-weight:600;line-height:1.15;letter-spacing:-.024em;color:#fff}
+.ai-desc{max-width:36em;font-size:16px;line-height:1.65;color:var(--on-dark-muted);margin-bottom:26px}
+.ai-desc--single{max-width:none;white-space:nowrap}
+.ai-credit{margin-top:-10px;margin-bottom:26px;max-width:46em;font-size:15px;line-height:1.65;color:#d2d2d7}
+.gif-grid{margin-top:0;column-count:4;column-gap:16px}
+.gif-grid figure{break-inside:avoid;margin:0 0 16px}
+.gif-grid .thumb{background:var(--tile-3);border-color:rgba(255,255,255,.08)}
+.gif-grid .thumb img{height:auto;object-fit:contain}
+.gif-cap{margin-top:8px;font-size:12px;color:#a1a1a6;letter-spacing:0;text-align:center}
+.section--dark .gallery .thumb{background:var(--tile-3);border-color:rgba(255,255,255,.08)}
+.ai-actions{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px}
+.ai-note{font-size:12px;color:#a1a1a6;letter-spacing:.01em}
+.qr-card{display:inline-flex;align-items:center;gap:14px;padding:12px 16px;border-radius:14px;background:var(--tile-2);border:1px solid rgba(255,255,255,.08);color:#d2d2d7}
+.qr-card .qr{flex:none;width:84px;border-radius:10px;overflow:hidden;background:#000}
+.qr-card .qr img{width:100%;height:auto}
+.qr-card p{font-size:13px;line-height:1.5;color:#d2d2d7;letter-spacing:0}
+.qr-card p strong{display:block;color:#fff;font-weight:600;font-size:14px}
+.care-note{font-size:13px;color:#a1a1a6}
+.ai-wrap-note{margin-top:clamp(56px,7vw,88px);padding-top:26px;border-top:1px solid rgba(255,255,255,.12);max-width:62em;font-size:15px;line-height:1.7;color:var(--on-dark-muted)}
+.ai-wrap-note strong{color:#fff;font-weight:600;margin-right:10px}
+
+/* ---------- photo section ---------- */
+.series + .series{margin-top:clamp(64px,8vw,112px)}
+.series-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;padding-top:22px;margin-bottom:22px;border-top:1px solid var(--hairline)}
+.series-head h3{font-family:var(--font-display);font-size:clamp(24px,3vw,36px);font-weight:600;line-height:1.15;letter-spacing:-.022em}
+.series-meta{display:flex;align-items:baseline;gap:14px;font-size:13px;color:var(--muted);letter-spacing:.01em}
+.series-meta em{font-family:var(--font-display);font-style:italic;font-size:15px}
+.series-lead{margin:-8px 0 24px;font-size:16px;line-height:1.6;color:#6e6e73;max-width:34em}
+.gallery--portraits{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:0}
+.gallery--lookback{margin-top:0}
+.lookback-row + .lookback-row{margin-top:16px}
+.lookback-row{display:grid;gap:16px}
+.lookback-row--portraits{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lookback-row--landscapes{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hello-row + .hello-row{margin-top:16px}
+.hello-row{display:grid;gap:16px}
+.hello-row--three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hello-row--mixed{grid-template-columns:10fr 17fr;align-items:center}
+.hello-row--mixed .thumb--portrait{aspect-ratio:3/4}
+.hello-row--mixed .thumb--landscape{aspect-ratio:4/3}
+
+/* ---------- footer ---------- */
+.footer{background:var(--parchment);color:var(--muted-80);padding:clamp(48px,5vw,64px) 0;border-top:1px solid var(--hairline)}
+.footer-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+.footer-brand{font-family:var(--font-display);font-size:24px;font-weight:600;letter-spacing:-.02em;color:var(--ink)}
+.footer-en{margin-top:6px;font-size:13px;font-style:italic;color:var(--muted)}
+.footer h4{margin-bottom:12px;font-size:12px;font-weight:600;color:var(--ink);letter-spacing:.06em}
+.footer-col a{display:block;padding:5px 0;font-size:14px;color:var(--muted-80);letter-spacing:0}
+.footer-col a:hover{color:var(--blue)}
+
+/* ---------- reveal ---------- */
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .reveal.is-in{opacity:1;transform:none}
+
+/* ---------- lightbox ---------- */
+.lightbox{position:fixed;inset:0;z-index:120;display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto minmax(0,1fr);align-items:center;justify-items:center;gap:8px;padding:0 clamp(10px,3vw,32px) 24px;background:rgba(0,0,0,.94);color:#fff;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.lb-top{grid-column:1 / -1;width:100%;display:flex;align-items:center;justify-content:space-between;height:64px;padding:0 4px}
+.lb-count{font-size:13px;color:#d2d2d7;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.lightbox .icon-btn{background:rgba(210,210,215,.2);color:#fff}
+.lightbox .icon-btn:hover{background:rgba(210,210,215,.36)}
+.lb-figure{grid-column:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-width:0;max-width:100%;min-height:0}
+.lb-img{max-width:100%;max-height:calc(100vh - 170px);max-height:calc(100svh - 170px);width:auto;height:auto;border-radius:10px;object-fit:contain;box-shadow:0 10px 60px rgba(0,0,0,.5)}
+.lb-caption{font-size:13px;line-height:1.5;color:#d2d2d7;text-align:center;max-width:60em;letter-spacing:0}
+.lb-arrow{grid-row:2;align-self:center}
+.lb-prev{grid-column:1}
+.lb-next{grid-column:3}
+.lightbox.modal-video{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
+.modal-video .lb-top{grid-column:1}
+.modal-video .lb-figure{grid-column:1;width:100%}
+.modal-video video{width:min(1100px,100%);max-height:calc(100svh - 130px);background:#000;border-radius:12px;display:block}
+
+/* ---------- responsive ---------- */
+@media (max-width:1060px){
+  .about-grid{grid-template-columns:minmax(0,300px) minmax(0,1fr)}
+  .project-head{grid-template-columns:minmax(0,280px) minmax(0,1fr)}
+  .project--flip .project-head{grid-template-columns:minmax(0,1fr) minmax(0,280px)}
+}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:28px}
+  .hero-visual{order:2}
+  .hero-visual img{width:min(72vw,340px)}
+  .hero-canvas{filter:blur(8px) saturate(.55)}
+  .hero-canvas.is-ready{opacity:.28}
+  .hero-copy{max-width:640px}
+  .about-grid{grid-template-columns:minmax(0,1fr);gap:36px}
+  .about-photo{max-width:360px}
+  #about .about-mark{--mark-x:-8%;--mark-y:0px;filter:blur(3px) saturate(.88);opacity:.13}
+  .project-head,.project--flip .project-head{grid-template-columns:minmax(0,1fr);gap:28px}
+  .project--flip .project-media{order:0}
+  .project-media{max-width:400px}
+  #cunpi .project-head::before{background-size:contain;background-position:55% 10%}
+  .gallery--4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gallery--3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gallery--portraits{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .gif-grid{column-count:3}
+}
+@media (max-width:833px){
+  .global-links{display:none}
+  .nav-toggle{display:inline-flex}
+  .globalnav.is-open .global-links{position:absolute;top:44px;left:0;right:0;display:flex;flex-direction:column;align-items:stretch;gap:0;background:#000;padding:6px var(--gutter) 18px;border-top:1px solid rgba(255,255,255,.14)}
+  .globalnav.is-open .global-links a{padding:14px 0;font-size:17px;color:#f5f5f7;border-bottom:1px solid rgba(255,255,255,.1)}
+  .globalnav.is-open .global-links a:last-child{border-bottom:0}
+  .global-links a.is-active::after{display:none}
+  .hero-specs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-specs a{padding-left:0 !important;border-left:0 !important}
+  .hero-specs a:nth-child(even){padding-left:24px !important;border-left:1px solid var(--hairline) !important}
+  .hero-specs a:nth-child(n+3){border-top:1px solid var(--hairline)}
+  .about-cols{grid-template-columns:minmax(0,1fr);gap:36px}
+  .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-brand{grid-column:1 / -1}
+  .gif-grid{column-count:2}
+}
+@media (max-width:640px){
+  .gallery--2,.gallery--3,.gallery--4{grid-template-columns:minmax(0,1fr)}
+  .gallery--portraits{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hello-row--three{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hello-row--three figure:last-child{grid-column:1 / -1}
+  .hello-row--mixed{grid-template-columns:minmax(0,1fr)}
+  .lookback-row--portraits,.lookback-row--landscapes{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .scroller > figure{flex-basis:80vw}
+  .facts{grid-template-columns:minmax(0,1fr)}
+  .timeline li{grid-template-columns:88px minmax(0,1fr)}
+  .lb-arrow{width:40px;height:40px}
+  .lightbox{grid-template-columns:auto minmax(0,1fr) auto;padding:0 8px 18px;gap:2px}
+  .lb-img{max-height:calc(100svh - 190px)}
+  .synopsis summary{font-size:13px}
+  .project-actions{gap:6px 18px}
+  .btn{padding:11px 20px;font-size:15px}
+  .qr-card{width:100%}
+}
+@media (max-width:600px){
+  .ai-desc--single{white-space:normal}
+}
+@media (max-width:420px){
+  .gallery{gap:12px}
+  .gallery--portraits{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .hero h1{font-size:60px}
+  .footer-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (hover:none){
+  .thumb::after{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
+}
+
+/* ---------- AI copy: single line on wide screens ---------- */
+#ai .section-head{max-width:var(--container)}
+.ai-lead--single{max-width:none;white-space:nowrap;font-size:clamp(18px,1.45vw,20px);line-height:1.5}
+.ai-desc--line{max-width:none;white-space:nowrap}
+@media (max-width:1229px){.ai-desc--line{white-space:normal;max-width:36em}}
+@media (max-width:1199px){#ai .section-head{max-width:860px}.ai-lead--single{white-space:normal;font-size:clamp(18px,1.9vw,24px);max-width:37em}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<!-- ======================= Global nav ======================= -->
+<header class="globalnav" id="globalnav">
+  <div class="globalnav-inner">
+    <a class="brand" href="#top" aria-label="肖宇轩 作品集，回到顶部">肖宇轩 <span class="brand-en">Charlie Xiao</span></a>
+    <nav class="global-links" id="globalLinks" aria-label="主导航">
+      <a href="#about">个人简介</a>
+      <a href="#films">短片作品</a>
+      <a href="#shorts">短视频</a>
+      <a href="#ai">AI 创作</a>
+      <a href="#photo">人像摄影</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="globalLinks">菜单 <span aria-hidden="true">＋</span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ======================= Hero ======================= -->
+<section class="hero" id="top" aria-label="首页">
+  <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Portfolio · 2026</p>
+        <h1>肖宇轩</h1>
+        <p class="hero-en">Charlie Xiao</p>
+        <p class="hero-role">24级浙江传媒学院 广播电视编导专业 综艺晚会方向</p>
+        <p class="hero-lead">品牌创意内容/视频制作/AI创作</p>
+        <div class="hero-cta">
+          <a class="btn btn--primary" href="#films">查看作品</a>
+          <a class="link" href="#about">了解我 <span class="arrow" aria-hidden="true">›</span></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/img/hero.webp" width="1200" height="1600" alt="肖宇轩肖像" fetchpriority="high">
+      </div>
+    </div>
+    <nav class="hero-specs" aria-label="作品分类">
+      <a href="#films"><span class="num">01</span><span class="name">短片作品</span><span class="en">Short Films</span></a>
+      <a href="#shorts"><span class="num">02</span><span class="name">短视频</span><span class="en">Short Video</span></a>
+      <a href="#ai"><span class="num">03</span><span class="name">AI 创作</span><span class="en">AI Creation</span></a>
+      <a href="#photo"><span class="num">04</span><span class="name">人像摄影</span><span class="en">Portrait</span></a>
+    </nav>
+  </div>
+</section>
+
+<!-- ======================= About ======================= -->
+<section class="section section--parchment" id="about" aria-labelledby="about-title">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow">01 · About</p>
+      <h2 class="title" id="about-title">关于我<span class="en">Self-introduction</span></h2>
+      <div class="about-mark" aria-hidden="true"></div>
+    </header>
+
+    <div class="about-grid reveal">
+      <figure class="about-photo">
+        <img src="assets/img/about.jpg" width="1400" height="1859" alt="肖宇轩生活照" loading="lazy" decoding="async">
+        <figcaption>肖宇轩 · 杭州</figcaption>
+      </figure>
+      <div class="about-body">
+        <dl class="facts">
+          <div><dt>学校</dt><dd>浙江传媒学院</dd></div>
+          <div><dt>专业</dt><dd>广播电视编导</dd></div>
+          <div><dt>年级</dt><dd>2024 级</dd></div>
+          <div><dt>方向</dt><dd>品牌创意内容/视频制作/AI创作</dd></div>
+        </dl>
+        <div class="about-cols">
+          <div>
+            <h3 class="subhead">荣誉与校园经历 <span class="en">Honors</span></h3>
+            <ul class="timeline">
+              <li><span class="year">2024—2025</span><span class="what">浙江传媒学院二等奖学金</span></li>
+              <li><span class="year">2025</span><span class="what">浙江传媒学院艺术团摄制中心<span class="role">摄像部工作人员</span></span></li>
+              <li><span class="year">2024—2025</span><span class="what">浙江传媒学院电视与视听艺术学院<span class="role">组织部干事</span></span></li>
+              <li><span class="year">2025</span><span class="what">浙江传媒学院艺带e路社团<span class="role">文化传播部成员</span></span></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="subhead">实习经历 <span class="en">Internships</span></h3>
+            <ul class="timeline">
+              <li><span class="year">2026.07—12</span><span class="what">上海磐松私募基金管理有限公司<span class="role">品牌部 · 视频制作实习生</span></span></li>
+              <li><span class="year">2026.04—至今</span><span class="what">深圳芙康元生物科技有限公司<span class="role">线上运营</span></span></li>
+              <li><span class="year">2026.03—至今</span><span class="what">杭州味舍·临湖上宴餐厅<span class="role">线上运营</span></span></li>
+              <li><span class="year">2025.10—12</span><span class="what">浙江省杭州热气球影像<span class="role">摄像第二机位</span></span></li>
+              <li><span class="year">2025.07—08</span><span class="what">湖南省衡阳市蒸湘区融媒体中心<span class="role">影像拍摄与剪辑</span></span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= Films ======================= -->
+<section class="section" id="films" aria-labelledby="films-title">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow">02 · Film &amp; Video</p>
+      <h2 class="title" id="films-title">短片作品<span class="en">Selected Short Films</span></h2>
+    </header>
+
+    <!-- 红晓 -->
+    <article class="project" id="hongxiao" aria-labelledby="hongxiao-title">
+      <div class="project-head reveal">
+        <div class="project-media">
+          <a class="poster" href="assets/img/hongxiao-poster.webp" data-lightbox data-group="hongxiao" data-caption="《红晓》海报" aria-label="放大查看《红晓》海报">
+            <img src="assets/img/hongxiao-poster.webp" width="1200" height="1698" alt="《红晓》海报：女大学生站在窗边，红色片名" loading="lazy" decoding="async">
+          </a>
+          <p class="caption">《红晓》 · 2025</p>
+        </div>
+        <div class="project-info">
+          <p class="kicker">Short Film — 01</p>
+          <h3 id="hongxiao-title">红晓</h3>
+          <p class="roles">导演 · 编剧 · 2025</p>
+          <p class="project-lead">抗战烈士牺牲后魂穿现代，并为大学生上了一堂鲜活的爱国思政课。</p>
+          <div class="chips">
+            <span class="chip">2025 年浙江传媒学院 “镜头里的思政课” 短片作品</span>
+          </div>
+          <details class="synopsis">
+            <summary>剧情简介 <span class="summary-en">Synopsis</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="synopsis-body">
+              <p>抗战时期，20 岁的救援队员徐红在日军轰炸中牺牲，灵魂穿越到 2025 年，魂穿于女大学生徐晓身上。</p>
+              <p>在室友陈思思的解惑下，徐红得知祖国早已迎来和平，日本战败。作为历史的亲历者，面对对战争认知模糊的同龄人，她在社团分享会上，讲述了杭州沦陷的苦难、自己参军救援的经历，震撼全场。</p>
+              <p>见证现代中国的强大安稳后，徐红深知自己的使命与青春属于烽火岁月，这个和平年代应归还于真正的徐晓。最终，她选择让灵魂回归故土战场，用跨时空的坚守，让身边人读懂和平的沉重与珍贵。</p>
+            </div>
+          </details>
+          <div class="project-actions">
+            <a class="btn btn--primary js-watch" href="https://pan.quark.cn/s/470808b2f1f3" target="_blank" rel="noopener noreferrer" data-video-id="hongxiao" data-video-title="《红晓》完整短片" data-video-poster="assets/img/hongxiao-poster.webp">观看完整短片 <span aria-hidden="true">↗</span></a>
+            <a class="link" href="#gallery-hongxiao">全部剧照 · 06</a>
+          </div>
+        </div>
+      </div>
+      <div class="gallery gallery--3 reveal" id="gallery-hongxiao" aria-label="红晓剧照">
+        <figure><a class="thumb thumb--video" href="assets/img/hongxiao-01.webp" data-lightbox data-group="hongxiao" data-caption="《红晓》剧照 01" aria-label="放大查看《红晓》剧照 01"><img src="assets/img/hongxiao-01.webp" width="1920" height="1080" alt="《红晓》剧照：女大学生站在窗边" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/hongxiao-02.webp" data-lightbox data-group="hongxiao" data-caption="《红晓》剧照 02" aria-label="放大查看《红晓》剧照 02"><img src="assets/img/hongxiao-02.webp" width="1920" height="1080" alt="《红晓》剧照：两名女生坐在教室里交谈" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/hongxiao-03.webp" data-lightbox data-group="hongxiao" data-caption="《红晓》剧照 03" aria-label="放大查看《红晓》剧照 03"><img src="assets/img/hongxiao-03.webp" width="1920" height="1080" alt="《红晓》剧照：两名女生在户外同行" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/hongxiao-04.webp" data-lightbox data-group="hongxiao" data-caption="《红晓》剧照 04" aria-label="放大查看《红晓》剧照 04"><img src="assets/img/hongxiao-04.webp" width="1920" height="1080" alt="《红晓》剧照：社团分享会现场" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/hongxiao-05.webp" data-lightbox data-group="hongxiao" data-caption="《红晓》剧照 05" aria-label="放大查看《红晓》剧照 05"><img src="assets/img/hongxiao-05.webp" width="1920" height="1080" alt="《红晓》剧照：窗边的女生" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/hongxiao-06.webp" data-lightbox data-group="hongxiao" data-caption="《红晓》剧照 06" aria-label="放大查看《红晓》剧照 06"><img src="assets/img/hongxiao-06.webp" width="1920" height="1080" alt="《红晓》剧照：女生低头沉思" loading="lazy" decoding="async"></a></figure>
+      </div>
+    </article>
+
+    <!-- 寸皮藏愿 -->
+    <article class="project project--flip" id="cunpi" aria-labelledby="cunpi-title">
+      <div class="project-head reveal">
+        <div class="project-media">
+          <a class="poster" href="assets/img/cunpi-poster.webp" data-lightbox data-group="cunpi" data-caption="《寸皮藏愿》主角周梅英" aria-label="放大查看《寸皮藏愿》主角照片">
+            <img src="assets/img/cunpi-poster.webp" width="1400" height="2100" alt="《寸皮藏愿》主角周梅英手持皮雕包" loading="lazy" decoding="async">
+          </a>
+          <p class="caption">《寸皮藏愿》 · 2025</p>
+        </div>
+        <div class="project-info">
+          <p class="kicker">Short Documentary — 02</p>
+          <h3 id="cunpi-title">寸皮藏愿</h3>
+          <p class="roles">导演 · 摄像 · 2025</p>
+          <p class="project-lead">杭州市非遗皮雕师周梅英女士的纪录片短视频。</p>
+          <div class="chips chips--column">
+            <span class="chip">参赛作品 · 第二十届中国好创意暨全国数字艺术设计大赛</span>
+            <span class="chip">参赛作品 · 第十二届浙江省大学生新闻节</span>
+          </div>
+          <details class="synopsis">
+            <summary>项目简介 <span class="summary-en">About the Project</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="synopsis-body">
+              <p>2025 年 10 月，钱塘区人民政府发布第二轮区非物质文化遗产项目代表性名录，钱塘皮雕技艺位列其中。我们与钱塘区白杨街道相关单位协作，联系到钱塘皮雕第五代传承人、手工皮雕师周梅英女士。我们走进周梅英老师的工作室，听听她的创作故事与非遗心愿，体验非遗皮雕的雕刻技法。</p>
+              <p>《寸皮藏愿》采用 AIGC 技术与实拍相结合的方式进行创作。我利用即梦 AI 生成文物复原造型，提高了叙事效率和趣味性，丰富了短视频内容；利用学校演播室拍摄皮雕细节展示，使得视频更加精美成熟。</p>
+            </div>
+          </details>
+          <div class="project-actions">
+            <a class="btn btn--primary js-watch" href="https://pan.quark.cn/s/d43743682dc1" target="_blank" rel="noopener noreferrer" data-video-id="cunpi" data-video-title="《寸皮藏愿》完整短片" data-video-poster="assets/img/cunpi-poster.webp">观看完整短片 <span aria-hidden="true">↗</span></a>
+            <a class="link" href="#gallery-cunpi">全部剧照 · 06</a>
+          </div>
+        </div>
+      </div>
+      <div class="gallery gallery--3 reveal" id="gallery-cunpi" aria-label="寸皮藏愿剧照">
+        <figure><a class="thumb thumb--video" href="assets/img/cunpi-01.webp" data-lightbox data-group="cunpi" data-caption="《寸皮藏愿》剧照 01" aria-label="放大查看《寸皮藏愿》剧照 01"><img src="assets/img/cunpi-01.webp" width="1440" height="810" alt="《寸皮藏愿》剧照：手工雕刻皮具" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/cunpi-02.webp" data-lightbox data-group="cunpi" data-caption="《寸皮藏愿》剧照 02" aria-label="放大查看《寸皮藏愿》剧照 02"><img src="assets/img/cunpi-02.webp" width="1440" height="810" alt="《寸皮藏愿》剧照：两只皮雕手提包" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/cunpi-03.webp" data-lightbox data-group="cunpi" data-caption="《寸皮藏愿》剧照 03" aria-label="放大查看《寸皮藏愿》剧照 03"><img src="assets/img/cunpi-03.webp" width="1440" height="810" alt="《寸皮藏愿》剧照：皮雕纹样特写" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/cunpi-04.webp" data-lightbox data-group="cunpi" data-caption="《寸皮藏愿》剧照 04" aria-label="放大查看《寸皮藏愿》剧照 04"><img src="assets/img/cunpi-04.webp" width="1440" height="810" alt="《寸皮藏愿》剧照：周梅英在工作室" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/cunpi-05.webp" data-lightbox data-group="cunpi" data-caption="《寸皮藏愿》剧照 05" aria-label="放大查看《寸皮藏愿》剧照 05"><img src="assets/img/cunpi-05.webp" width="1440" height="810" alt="《寸皮藏愿》剧照：AIGC 生成的古街场景" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/cunpi-06.webp" data-lightbox data-group="cunpi" data-caption="《寸皮藏愿》剧照 06" aria-label="放大查看《寸皮藏愿》剧照 06"><img src="assets/img/cunpi-06.webp" width="1440" height="810" alt="《寸皮藏愿》剧照：AIGC 复原的皮雕包" loading="lazy" decoding="async"></a></figure>
+      </div>
+    </article>
+
+    <!-- 当世界只剩下噪点 -->
+    <article class="project" id="zaodian" aria-labelledby="zaodian-title">
+      <div class="project-head reveal">
+        <div class="project-media">
+          <a class="poster" href="assets/img/zaodian-poster.webp" data-lightbox data-group="zaodian" data-caption="《当世界只剩下噪点》剧本" aria-label="放大查看《当世界只剩下噪点》剧本">
+            <img src="assets/img/zaodian-poster.webp" width="885" height="1210" alt="《当世界只剩下噪点》剧本页面" loading="lazy" decoding="async">
+          </a>
+          <p class="caption">《当世界只剩下噪点》 · 2025</p>
+        </div>
+        <div class="project-info">
+          <p class="kicker">Short Film — 03</p>
+          <h3 id="zaodian-title">当世界只剩下噪点</h3>
+          <p class="roles">编剧 · 2025</p>
+          <p class="project-lead">中秋节本是团圆之夜，加班的程序员在归家思念与突发牙痛的双重夹击下，陷入工作乱码、deadline 催促的困境。芬必得 15 分钟快速止痛，助他准点下班，重拾团圆时刻。</p>
+          <div class="chips">
+            <span class="chip">2025 年上海国际大学生广告节 · 入围作品</span>
+          </div>
+          <details class="synopsis">
+            <summary>剧情简介 <span class="summary-en">Synopsis</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="synopsis-body">
+              <p>剧本以年轻人职场场景为核心，契合材料要求。在此基础上，我们立足现实职场生态进行延伸 —— 着眼当代年轻人 “职场责任” 与 “节日团圆” 的矛盾境遇，将加班的工作场景与中秋节的团圆之夜结合起来。这份场景的碰撞，具有情感张力：我们顺势融入员工对家人的牵挂与思念，串联起同事间互助的情谊，让剧情立体化。</p>
+              <p>如此设计，既还原了年轻人的真实生活图景，更以结局的圆满触动人心，让广告在传递职场共鸣的同时，沉淀下直抵内心的温情与共情，让情感表达更有厚度，也让芬必得与职场受众的联结更为深刻。</p>
+            </div>
+          </details>
+          <div class="project-actions">
+            <a class="btn btn--primary js-watch" href="https://share.icloud.com/photos/05fQHZhZYkU4F35qhBv3jrAVA" target="_blank" rel="noopener noreferrer" data-video-id="zaodian" data-video-title="《当世界只剩下噪点》完整短片" data-video-poster="assets/img/zaodian-poster.webp">观看完整短片 <span aria-hidden="true">↗</span></a>
+            <a class="link" href="#gallery-zaodian">全部剧照 · 04</a>
+          </div>
+        </div>
+      </div>
+      <div class="gallery gallery--2 reveal" id="gallery-zaodian" aria-label="当世界只剩下噪点剧照">
+        <figure><a class="thumb thumb--video" href="assets/img/zaodian-01.webp" data-lightbox data-group="zaodian" data-caption="《当世界只剩下噪点》剧照 01" aria-label="放大查看《当世界只剩下噪点》剧照 01"><img src="assets/img/zaodian-01.webp" width="1891" height="1073" alt="《当世界只剩下噪点》剧照：程序员坐在电脑前" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/zaodian-02.webp" data-lightbox data-group="zaodian" data-caption="《当世界只剩下噪点》剧照 02" aria-label="放大查看《当世界只剩下噪点》剧照 02"><img src="assets/img/zaodian-02.webp" width="1916" height="1080" alt="《当世界只剩下噪点》剧照：程序员扶额" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/zaodian-03.webp" data-lightbox data-group="zaodian" data-caption="《当世界只剩下噪点》剧照 03" aria-label="放大查看《当世界只剩下噪点》剧照 03"><img src="assets/img/zaodian-03.webp" width="1920" height="1059" alt="《当世界只剩下噪点》剧照：人物手持手机" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/zaodian-04.webp" data-lightbox data-group="zaodian" data-caption="《当世界只剩下噪点》剧照 04" aria-label="放大查看《当世界只剩下噪点》剧照 04"><img src="assets/img/zaodian-04.webp" width="1920" height="1072" alt="《当世界只剩下噪点》剧照：键盘上打字的双手" loading="lazy" decoding="async"></a></figure>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ======================= Shorts ======================= -->
+<section class="section section--parchment" id="shorts" aria-labelledby="shorts-title">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow">03 · Short Video</p>
+      <h2 class="title" id="shorts-title">短视频<span class="en">Event Coverage</span></h2>
+    </header>
+
+    <div class="shorts-head reveal">
+      <div>
+        <p class="kicker">Event Video — 2025.07</p>
+        <h3>防欺反凌，利剑护蕾</h3>
+        <p class="roles">摄像 · 剪辑 · 实习作品</p>
+      </div>
+      <div>
+        <a class="btn btn--primary js-watch" href="https://pan.quark.cn/s/1633879b8e36" target="_blank" rel="noopener noreferrer" data-video-id="shijian" data-video-title="防欺反凌，利剑护蕾">观看短视频 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+
+    <div class="scroller-wrap reveal">
+      <div class="scroller-nav">
+        <button class="icon-btn" type="button" data-scroller-prev aria-label="向左滚动剧照">←</button>
+        <button class="icon-btn" type="button" data-scroller-next aria-label="向右滚动剧照">→</button>
+      </div>
+      <div class="scroller" data-scroller aria-label="防欺反凌，利剑护蕾 剧照">
+        <figure>
+          <a class="thumb" href="assets/img/shijian-01.webp" data-lightbox data-group="shijian" data-caption="《防欺反凌，利剑护蕾》画面 01" aria-label="放大查看画面 01"><img src="assets/img/shijian-01.webp" width="472" height="264" alt="《防欺反凌，利剑护蕾》片头画面" loading="lazy" decoding="async"></a>
+          <p class="cap">01 · 片头</p>
+        </figure>
+        <figure>
+          <a class="thumb" href="assets/img/shijian-02.webp" data-lightbox data-group="shijian" data-caption="《防欺反凌，利剑护蕾》画面 02" aria-label="放大查看画面 02"><img src="assets/img/shijian-02.webp" width="479" height="266" alt="《防欺反凌，利剑护蕾》活动现场观众" loading="lazy" decoding="async"></a>
+          <p class="cap">02 · 现场</p>
+        </figure>
+        <figure>
+          <a class="thumb" href="assets/img/shijian-03.webp" data-lightbox data-group="shijian" data-caption="《防欺反凌，利剑护蕾》画面 03" aria-label="放大查看画面 03"><img src="assets/img/shijian-03.webp" width="485" height="268" alt="《防欺反凌，利剑护蕾》课堂上的孩子们" loading="lazy" decoding="async"></a>
+          <p class="cap">03 · 课堂</p>
+        </figure>
+        <figure>
+          <a class="thumb" href="assets/img/shijian-04.webp" data-lightbox data-group="shijian" data-caption="《防欺反凌，利剑护蕾》画面 04" aria-label="放大查看画面 04"><img src="assets/img/shijian-04.webp" width="1400" height="785" alt="《防欺反凌，利剑护蕾》采访画面" loading="lazy" decoding="async"></a>
+          <p class="cap">04 · 采访</p>
+        </figure>
+        <figure>
+          <a class="thumb" href="assets/img/shijian-05.webp" data-lightbox data-group="shijian" data-caption="《防欺反凌，利剑护蕾》画面 05" aria-label="放大查看画面 05"><img src="assets/img/shijian-05.webp" width="470" height="254" alt="《防欺反凌，利剑护蕾》互动环节" loading="lazy" decoding="async"></a>
+          <p class="cap">05 · 互动</p>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= AI ======================= -->
+<section class="section section--dark" id="ai" aria-labelledby="ai-title">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow">04 · AI Creation</p>
+      <h2 class="title" id="ai-title">AI 创作<span class="en">Experiments with AI</span></h2>
+      <p class="section-lead ai-lead--single">在磐松资产品牌部实习期间，参与公司 AI 内容与宣传片制作，涵盖员工互动视频、理念宣传动画、AI 短视频系列与公司宣传片拍摄。</p>
+    </header>
+
+    <!-- 松松喵表情包系列 -->
+    <article class="ai-project reveal" aria-labelledby="ai-cat-title">
+      <div class="ai-head">
+        <span class="idx">01</span>
+        <h3 id="ai-cat-title">松松喵表情包系列</h3>
+      </div>
+      <p class="ai-desc">产出办公、春节、健身主题的松松喵 IP 表情包；负责官网首页 Banner 剪辑。</p>
+      <div class="gif-grid" aria-label="松松喵表情包动图">
+        <figure>
+          <a class="thumb" href="assets/img/cat-01.webp" data-lightbox data-group="cat" data-caption="松松喵 · 新年快乐 01" aria-label="放大查看松松喵动图 01"><img src="assets/img/cat-01.webp" width="420" height="420" alt="松松喵表情包：松松喵与伙伴拜年" loading="lazy" decoding="async"></a>
+        </figure>
+        <figure>
+          <a class="thumb" href="assets/img/cat-02.webp" data-lightbox data-group="cat" data-caption="松松喵 · 红包拿来" aria-label="放大查看松松喵动图 02"><img src="assets/img/cat-02.webp" width="420" height="420" alt="松松喵表情包：递出红包" loading="lazy" decoding="async"></a>
+        </figure>
+        <figure>
+          <a class="thumb" href="assets/img/cat-03.webp" data-lightbox data-group="cat" data-caption="松松喵 · 新年快乐 02" aria-label="放大查看松松喵动图 03"><img src="assets/img/cat-03.webp" width="420" height="420" alt="松松喵表情包：松松喵举着鞭炮" loading="lazy" decoding="async"></a>
+        </figure>
+        <figure>
+          <a class="thumb" href="assets/img/cat-04.webp" data-lightbox data-group="cat" data-caption="松松喵 · 大吉大利" aria-label="放大查看松松喵动图 04"><img src="assets/img/cat-04.webp" width="420" height="420" alt="松松喵表情包：松松喵捧着橘子" loading="lazy" decoding="async"></a>
+        </figure>
+        <figure>
+          <a class="thumb" href="assets/img/cat-05.webp" data-lightbox data-group="cat" data-caption="松松喵 · 你好" aria-label="放大查看松松喵动图 05"><img src="assets/img/cat-05.webp" width="400" height="711" alt="松松喵表情包：叠在一起的松松喵们说你好" loading="lazy" decoding="async"></a>
+        </figure>
+        <figure>
+          <a class="thumb" href="assets/img/cat-06.webp" data-lightbox data-group="cat" data-caption="松松喵 · JUST DO IT" aria-label="放大查看松松喵动图 06"><img src="assets/img/cat-06.webp" width="420" height="420" alt="松松喵表情包：戴墨镜的松松喵与小伙伴" loading="lazy" decoding="async"></a>
+        </figure>
+      </div>
+    </article>
+
+    <!-- 公司理念宣传动画系列《松松喵和朋友们》 -->
+    <article class="ai-project reveal" aria-labelledby="ai-anim-title">
+      <div class="ai-head">
+        <span class="idx">02</span>
+        <h3 id="ai-anim-title">公司理念宣传动画系列《松松喵和朋友们》</h3>
+      </div>
+      <p class="ai-desc ai-desc--single">以动画角色演绎企业理念，把规则与价值观转译成更容易被记住的画面。</p>
+      <p class="ai-credit">协助制作《松松喵和朋友们》系列 4 期，以轻量化动画传递品牌理念；全网浏览量 3 万+、点赞 2000+。</p>
+      <div class="gallery gallery--4" aria-label="公司理念宣传动画系列《松松喵和朋友们》场景">
+        <figure><a class="thumb thumb--video" href="assets/img/anim-01.webp" data-lightbox data-group="anim" data-caption="公司理念宣传动画系列《松松喵和朋友们》 · 场景 01" aria-label="放大查看公司理念宣传动画系列《松松喵和朋友们》场景 01"><img src="assets/img/anim-01.webp" width="1600" height="900" alt="公司理念宣传动画系列《松松喵和朋友们》：角色在跑道上接力" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/anim-02.webp" data-lightbox data-group="anim" data-caption="公司理念宣传动画系列《松松喵和朋友们》 · 场景 02" aria-label="放大查看公司理念宣传动画系列《松松喵和朋友们》场景 02"><img src="assets/img/anim-02.webp" width="1600" height="900" alt="公司理念宣传动画系列《松松喵和朋友们》：角色在舞台上" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/anim-03.webp" data-lightbox data-group="anim" data-caption="公司理念宣传动画系列《松松喵和朋友们》 · 场景 03" aria-label="放大查看公司理念宣传动画系列《松松喵和朋友们》场景 03"><img src="assets/img/anim-03.webp" width="1600" height="900" alt="公司理念宣传动画系列《松松喵和朋友们》：角色进行拔河" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/anim-04.webp" data-lightbox data-group="anim" data-caption="公司理念宣传动画系列《松松喵和朋友们》 · 场景 04" aria-label="放大查看公司理念宣传动画系列《松松喵和朋友们》场景 04"><img src="assets/img/anim-04.webp" width="1600" height="900" alt="公司理念宣传动画系列《松松喵和朋友们》：角色在会议桌前看数据" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/anim-05.webp" data-lightbox data-group="anim" data-caption="公司理念宣传动画系列《松松喵和朋友们》 · 场景 05" aria-label="放大查看公司理念宣传动画系列《松松喵和朋友们》场景 05"><img src="assets/img/anim-05.webp" width="1600" height="900" alt="公司理念宣传动画系列《松松喵和朋友们》：关于内幕交易的提示画面" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/anim-06.webp" data-lightbox data-group="anim" data-caption="公司理念宣传动画系列《松松喵和朋友们》 · 场景 06" aria-label="放大查看公司理念宣传动画系列《松松喵和朋友们》场景 06"><img src="assets/img/anim-06.webp" width="1600" height="900" alt="公司理念宣传动画系列《松松喵和朋友们》：考拉与猫讨论储蓄罐" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/anim-07.webp" data-lightbox data-group="anim" data-caption="公司理念宣传动画系列《松松喵和朋友们》 · 场景 07" aria-label="放大查看公司理念宣传动画系列《松松喵和朋友们》场景 07"><img src="assets/img/anim-07.webp" width="1600" height="900" alt="公司理念宣传动画系列《松松喵和朋友们》：考拉喝水，兔子在旁" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/anim-08.webp" data-lightbox data-group="anim" data-caption="公司理念宣传动画系列《松松喵和朋友们》 · 场景 08" aria-label="放大查看公司理念宣传动画系列《松松喵和朋友们》场景 08"><img src="assets/img/anim-08.webp" width="1600" height="900" alt="公司理念宣传动画系列《松松喵和朋友们》：夜色中的角色" loading="lazy" decoding="async"></a></figure>
+      </div>
+      <div class="ai-actions">
+        <a class="qr-card" href="assets/img/qr-anim.webp" data-lightbox data-group="qr" data-caption="公司理念宣传动画系列《松松喵和朋友们》 · 抖音 App 扫码观看" aria-label="放大查看公司理念宣传动画系列《松松喵和朋友们》的抖音观看二维码">
+          <span class="qr"><img src="assets/img/qr-anim.webp" width="229" height="280" alt="公司理念宣传动画系列《松松喵和朋友们》抖音观看二维码" loading="lazy" decoding="async"></span>
+          <p><strong>抖音 App 扫码观看</strong>公司理念宣传动画系列《松松喵和朋友们》</p>
+        </a>
+      </div>
+      <div class="ai-actions">
+        <span class="ai-note">松松喵系列 · 抖音视频</span>
+        <a class="btn btn--primary" href="https://v.douyin.com/tGgUwwmgokA/" target="_blank" rel="noopener noreferrer" title="松松喵小剧场 · 公益普法特别篇" aria-label="在抖音观看松松喵小剧场 · 公益普法特别篇">公益普法特别篇 <span aria-hidden="true">↗</span></a>
+        <a class="btn btn--primary" href="https://v.douyin.com/MDhKW_57F_4/" target="_blank" rel="noopener noreferrer" title="拒绝无效内耗，拿下职场大结果 · 松松喵和朋友们" aria-label="在抖音观看拒绝无效内耗，拿下职场大结果">拒绝无效内耗 · 职场篇 <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+    <!-- AI 狼人杀 -->
+    <article class="ai-project reveal" aria-labelledby="ai-wolf-title">
+      <div class="ai-head">
+        <span class="idx">03</span>
+        <h3 id="ai-wolf-title">AI 游戏视频《AI狼人杀》</h3>
+      </div>
+      <p class="ai-desc ai-desc--line">负责制作员工互动游戏视频 4 期，从真实游戏素材中提炼人物设定、高光场面与剧情冲突，经叙事重构与节奏再造，实现轻量化、剧情化、趣味化的表达。</p>
+      <div class="gallery gallery--4" aria-label="AI狼人杀画面">
+        <figure><a class="thumb thumb--video" href="assets/img/wolf-01.webp" data-lightbox data-group="wolf" data-caption="《AI狼人杀》画面 01" aria-label="放大查看《AI狼人杀》画面 01"><img src="assets/img/wolf-01.webp" width="1600" height="885" alt="《AI狼人杀》画面：白发角色坐在长桌前" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/wolf-02.webp" data-lightbox data-group="wolf" data-caption="《AI狼人杀》画面 02" aria-label="放大查看《AI狼人杀》画面 02"><img src="assets/img/wolf-02.webp" width="1600" height="857" alt="《AI狼人杀》画面：两位角色对话" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/wolf-03.webp" data-lightbox data-group="wolf" data-caption="《AI狼人杀》画面 03" aria-label="放大查看《AI狼人杀》画面 03"><img src="assets/img/wolf-03.webp" width="1600" height="876" alt="《AI狼人杀》画面：白发角色发言" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/wolf-04.webp" data-lightbox data-group="wolf" data-caption="《AI狼人杀》画面 04" aria-label="放大查看《AI狼人杀》画面 04"><img src="assets/img/wolf-04.webp" width="1600" height="866" alt="《AI狼人杀》画面：游戏中的讨论场景" loading="lazy" decoding="async"></a></figure>
+      </div>
+      <div class="ai-actions">
+        <a class="qr-card" href="assets/img/qr-wolf.webp" data-lightbox data-group="qr" data-caption="《AI狼人杀》· 抖音 App 扫码观看" aria-label="放大查看《AI狼人杀》的抖音观看二维码">
+          <span class="qr"><img src="assets/img/qr-wolf.webp" width="240" height="271" alt="《AI狼人杀》抖音观看二维码" loading="lazy" decoding="async"></span>
+          <p><strong>抖音 App 扫码观看</strong>AI 游戏视频《AI狼人杀》</p>
+        </a>
+      </div>
+      <div class="ai-actions">
+        <span class="ai-note">AI 狼人杀 · 抖音视频</span>
+        <a class="btn btn--primary" href="https://v.douyin.com/hMT06eH46vM/" target="_blank" rel="noopener noreferrer" title="AI + 狼人杀？第二期来了！" aria-label="在抖音观看 AI + 狼人杀？第二期来了！">AI 狼人杀 · 第二期 <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+    <!-- 松谷猫宇宙 -->
+    <article class="ai-project reveal" aria-labelledby="ai-cats-title">
+      <div class="ai-head">
+        <span class="idx">04</span>
+        <h3 id="ai-cats-title">AI 短视频系列《松谷猫宇宙》</h3>
+      </div>
+      <p class="ai-desc ai-desc--line">负责系列前期生成测试，完成提示词编写、视频生成与效果筛选，验证系列化生产流程；横向对比主流 AI 视频模型性价比，输出选型建议。</p>
+      <div class="gallery gallery--3" aria-label="松谷猫宇宙画面">
+        <figure><a class="thumb thumb--video" href="assets/img/cats-01.webp" data-lightbox data-group="cats" data-caption="《松谷猫宇宙》画面 01" aria-label="放大查看《松谷猫宇宙》画面 01"><img src="assets/img/cats-01.webp" width="1600" height="900" alt="《松谷猫宇宙》画面：两只猫在桌边" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/cats-02.webp" data-lightbox data-group="cats" data-caption="《松谷猫宇宙》画面 02" aria-label="放大查看《松谷猫宇宙》画面 02"><img src="assets/img/cats-02.webp" width="1600" height="900" alt="《松谷猫宇宙》画面：穿厨师服的猫" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/cats-03.webp" data-lightbox data-group="cats" data-caption="《松谷猫宇宙》画面 03" aria-label="放大查看《松谷猫宇宙》画面 03"><img src="assets/img/cats-03.webp" width="1600" height="900" alt="《松谷猫宇宙》画面：穿西装的猫与同伴" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/cats-04.webp" data-lightbox data-group="cats" data-caption="《松谷猫宇宙》画面 04" aria-label="放大查看《松谷猫宇宙》画面 04"><img src="assets/img/cats-04.webp" width="1600" height="900" alt="《松谷猫宇宙》画面：两只猫在说话" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/cats-05.webp" data-lightbox data-group="cats" data-caption="《松谷猫宇宙》画面 05" aria-label="放大查看《松谷猫宇宙》画面 05"><img src="assets/img/cats-05.webp" width="1600" height="900" alt="《松谷猫宇宙》画面：几只猫围着纸箱" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--video" href="assets/img/cats-06.webp" data-lightbox data-group="cats" data-caption="《松谷猫宇宙》画面 06" aria-label="放大查看《松谷猫宇宙》画面 06"><img src="assets/img/cats-06.webp" width="1600" height="900" alt="《松谷猫宇宙》画面：猫站在今日开业的小黑板前" loading="lazy" decoding="async"></a></figure>
+      </div>
+      <div class="ai-actions">
+        <a class="btn btn--primary js-watch" href="https://pan.baidu.com/s/1hC7nOhfh9m_pJFJ-A4M6gA?pwd=l7ma" target="_blank" rel="noopener noreferrer" data-video-id="cats" data-video-title="《松谷猫宇宙》" data-video-poster="assets/img/cats-01.webp">观看完整短片 <span aria-hidden="true">↗</span></a>
+        <span class="ai-note">百度网盘 · 提取码 l7ma</span>
+      </div>
+    </article>
+
+    <p class="ai-wrap-note reveal"><strong>AI 提效</strong>与品牌部梳理 AI/Agent 在视频制作、品牌运营中的提效场景，沉淀部门专属 Skill 5 个，形成可复用的制作工具。</p>
+  </div>
+</section>
+
+<!-- ======================= Photo ======================= -->
+<section class="section" id="photo" aria-labelledby="photo-title">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow">05 · Portrait</p>
+      <h2 class="title" id="photo-title">人像摄影<span class="en">Portraits, 2025</span></h2>
+    </header>
+
+    <!-- 银杏叶里的冬 -->
+    <div class="series" id="series-autumn" aria-labelledby="series-autumn-title">
+      <div class="series-head reveal">
+        <h3 id="series-autumn-title">银杏叶里的冬</h3>
+        <p class="series-meta"><em>2025</em><span>8 张</span></p>
+      </div>
+      <div class="gallery gallery--portraits reveal" aria-label="银杏叶里的冬 人像">
+        <figure><a class="thumb thumb--portrait" href="assets/img/autumn-01.webp" data-lightbox data-group="autumn" data-caption="银杏叶里的冬 · 01" aria-label="放大查看《银杏叶里的冬》01"><img src="assets/img/autumn-01.webp" width="1200" height="1798" alt="银杏叶里的冬：戴帽子的女生" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--portrait" href="assets/img/autumn-02.webp" data-lightbox data-group="autumn" data-caption="银杏叶里的冬 · 02" aria-label="放大查看《银杏叶里的冬》02"><img src="assets/img/autumn-02.webp" width="1200" height="1798" alt="银杏叶里的冬：银杏树下的女生" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--portrait" href="assets/img/autumn-03.webp" data-lightbox data-group="autumn" data-caption="银杏叶里的冬 · 03" aria-label="放大查看《银杏叶里的冬》03"><img src="assets/img/autumn-03.webp" width="1024" height="1288" alt="银杏叶里的冬：落叶中的女生张开双臂" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--portrait" href="assets/img/autumn-04.webp" data-lightbox data-group="autumn" data-caption="银杏叶里的冬 · 04" aria-label="放大查看《银杏叶里的冬》04"><img src="assets/img/autumn-04.webp" width="1200" height="1798" alt="银杏叶里的冬：女生手捧银杏叶" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--portrait" href="assets/img/autumn-05.webp" data-lightbox data-group="autumn" data-caption="银杏叶里的冬 · 05" aria-label="放大查看《银杏叶里的冬》05"><img src="assets/img/autumn-05.webp" width="1200" height="1799" alt="银杏叶里的冬：女生的大头特写" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--portrait" href="assets/img/autumn-06.webp" data-lightbox data-group="autumn" data-caption="银杏叶里的冬 · 06" aria-label="放大查看《银杏叶里的冬》06"><img src="assets/img/autumn-06.webp" width="1200" height="1798" alt="银杏叶里的冬：女生侧身望向远处" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--portrait" href="assets/img/autumn-07.webp" data-lightbox data-group="autumn" data-caption="银杏叶里的冬 · 07" aria-label="放大查看《银杏叶里的冬》07"><img src="assets/img/autumn-07.webp" width="1200" height="1798" alt="银杏叶里的冬：女生仰望" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--portrait" href="assets/img/autumn-08.webp" data-lightbox data-group="autumn" data-caption="银杏叶里的冬 · 08" aria-label="放大查看《银杏叶里的冬》08"><img src="assets/img/autumn-08.webp" width="1200" height="1799" alt="银杏叶里的冬：女生低头看手中的叶子" loading="lazy" decoding="async"></a></figure>
+      </div>
+    </div>
+
+    <!-- 回望下一个秋 -->
+    <div class="series" id="series-lookback" aria-labelledby="series-lookback-title">
+      <div class="series-head reveal">
+        <h3 id="series-lookback-title">回望下一个秋</h3>
+        <p class="series-meta"><em>2025</em><span>4 张</span></p>
+      </div>
+      <div class="lookback-row lookback-row--portraits reveal">
+        <figure><a class="thumb thumb--portrait" href="assets/img/lookback-01.webp" data-lightbox data-group="lookback" data-caption="回望下一个秋 · 01" aria-label="放大查看《回望下一个秋》01"><img src="assets/img/lookback-01.webp" width="1080" height="1618" alt="回望下一个秋：穿红衣围白围巾的女生" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--portrait" href="assets/img/lookback-02.webp" data-lightbox data-group="lookback" data-caption="回望下一个秋 · 02" aria-label="放大查看《回望下一个秋》02"><img src="assets/img/lookback-02.webp" width="1080" height="1618" alt="回望下一个秋：女生站在红叶旁" loading="lazy" decoding="async"></a></figure>
+      </div>
+      <div class="lookback-row lookback-row--landscapes gallery--rows reveal">
+        <figure><a class="thumb thumb--landscape" href="assets/img/lookback-03.webp" data-lightbox data-group="lookback" data-caption="回望下一个秋 · 03" aria-label="放大查看《回望下一个秋》03"><img src="assets/img/lookback-03.webp" width="1400" height="934" alt="回望下一个秋：女生手捧银杏叶" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--landscape" href="assets/img/lookback-04.webp" data-lightbox data-group="lookback" data-caption="回望下一个秋 · 04" aria-label="放大查看《回望下一个秋》04"><img src="assets/img/lookback-04.webp" width="1400" height="934" alt="回望下一个秋：女生撑着透明雨伞走在灌木旁" loading="lazy" decoding="async"></a></figure>
+      </div>
+    </div>
+
+    <!-- 好久不见 -->
+    <div class="series" id="series-hello" aria-labelledby="series-hello-title">
+      <div class="series-head reveal">
+        <h3 id="series-hello-title">好久不见</h3>
+        <p class="series-meta"><em>2025</em><span>5 张</span></p>
+      </div>
+      <div class="hello-row hello-row--three reveal">
+        <figure><a class="thumb thumb--landscape" href="assets/img/hello-01.webp" data-lightbox data-group="hello" data-caption="好久不见 · 01" aria-label="放大查看《好久不见》01"><img src="assets/img/hello-01.webp" width="1500" height="1127" alt="好久不见：穿灰色大衣的女生走过秋日街道" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--landscape" href="assets/img/hello-02.webp" data-lightbox data-group="hello" data-caption="好久不见 · 02" aria-label="放大查看《好久不见》02"><img src="assets/img/hello-02.webp" width="1500" height="1126" alt="好久不见：女生抱着书站在黑色栏杆前" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--landscape" href="assets/img/hello-03.webp" data-lightbox data-group="hello" data-caption="好久不见 · 03" aria-label="放大查看《好久不见》03"><img src="assets/img/hello-03.webp" width="1500" height="1125" alt="好久不见：女生在红色门边回头" loading="lazy" decoding="async"></a></figure>
+      </div>
+      <div class="hello-row hello-row--mixed reveal">
+        <figure><a class="thumb thumb--portrait" href="assets/img/hello-04.webp" data-lightbox data-group="hello" data-caption="好久不见 · 04" aria-label="放大查看《好久不见》04"><img src="assets/img/hello-04.webp" width="1000" height="1331" alt="好久不见：戴耳机的女生倚着栏杆" loading="lazy" decoding="async"></a></figure>
+        <figure><a class="thumb thumb--landscape" href="assets/img/hello-05.webp" data-lightbox data-group="hello" data-caption="好久不见 · 05" aria-label="放大查看《好久不见》05"><img src="assets/img/hello-05.webp" width="1700" height="1277" alt="好久不见：女生站在湖边" loading="lazy" decoding="async"></a></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ======================= Footer ======================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">肖宇轩</p>
+        <p class="footer-en">Charlie Xiao — Portfolio 2026</p>
+      </div>
+      <div class="footer-col">
+        <h4>作品</h4>
+        <a href="#films">短片作品</a>
+        <a href="#shorts">短视频</a>
+        <a href="#ai">AI 创作</a>
+        <a href="#photo">人像摄影</a>
+      </div>
+      <div class="footer-col">
+        <h4>关于</h4>
+        <a href="#about">个人简介</a>
+        <a href="#top">回到顶部 ↑</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ======================= Lightbox ======================= -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片查看" hidden>
+  <div class="lb-top">
+    <span class="lb-count" id="lbCount" aria-live="polite"></span>
+    <button class="icon-btn" type="button" data-lb-close aria-label="关闭图片查看">✕</button>
+  </div>
+  <button class="icon-btn lb-arrow lb-prev" type="button" data-lb-prev aria-label="上一张">‹</button>
+  <figure class="lb-figure">
+    <img class="lb-img" id="lbImg" alt="">
+    <figcaption class="lb-caption" id="lbCaption"></figcaption>
+  </figure>
+  <button class="icon-btn lb-arrow lb-next" type="button" data-lb-next aria-label="下一张">›</button>
+</div>
+
+<!-- ======================= Video player ======================= -->
+<div class="lightbox modal-video" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoTitle" hidden>
+  <div class="lb-top">
+    <span class="lb-count" id="videoTitle"></span>
+    <button class="icon-btn" type="button" data-video-close aria-label="关闭视频">✕</button>
+  </div>
+  <figure class="lb-figure">
+    <video id="videoPlayer" controls playsinline preload="metadata"></video>
+  </figure>
+</div>
+
+<script src="assets/vendor/three/three.min.js"></script>
+<script src="assets/vendor/three/GLTFLoader.js"></script>
+<script src="assets/vendor/three/MeshoptDecoder.js"></script>
+<script src="assets/models/camera-model.js"></script>
+<script>
+(function () {
+  'use strict';
+  var hero = document.querySelector('.hero');
+  var canvas = document.getElementById('heroCanvas');
+  if (!hero || !canvas || !window.THREE || !THREE.GLTFLoader || !window.__CAMERA_MODEL_B64__) return;
+
+  var renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true, powerPreference: 'high-performance' });
+  } catch (err) { return; }
+  renderer.setClearColor(0x000000, 0);
+  renderer.outputEncoding = THREE.sRGBEncoding;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.08;
+
+  var scene = new THREE.Scene();
+  var camera = new THREE.PerspectiveCamera(24, 1, 0.1, 50);
+  camera.position.set(0, 0.15, 6.2);
+  camera.lookAt(0, 0, 0);
+
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x8a8a8f, 1.0));
+  var key = new THREE.DirectionalLight(0xffffff, 1.35);
+  key.position.set(2.4, 3.6, 3.2);
+  scene.add(key);
+  var rim = new THREE.DirectionalLight(0xffffff, 0.7);
+  rim.position.set(-3, 2.2, -2.4);
+  scene.add(rim);
+
+  var pivot = new THREE.Group();
+  scene.add(pivot);
+
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var baseYaw = -0.58;
+  var basePitch = -0.04;
+  var targetYaw = baseYaw, targetPitch = basePitch;
+  var curYaw = baseYaw, curPitch = basePitch;
+  var visible = true, rafId = 0, lastTime = 0, loaded = false;
+  var modelSize = new THREE.Vector3(0.371, 0.772, 1.088);
+
+  function renderOnce() {
+    pivot.rotation.set(curPitch, curYaw, 0);
+    renderer.render(scene, camera);
+  }
+
+  function applyLayout() {
+    var w = hero.clientWidth, h = hero.clientHeight;
+    if (!w || !h) return;
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
+    renderer.setSize(w, h, false);
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+    var visH = 2 * camera.position.z * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+    var visW = visH * camera.aspect;
+    var narrow = w < 900;
+    var targetH = visH * (narrow ? 0.54 : 0.64);
+    pivot.scale.setScalar(targetH / modelSize.y);
+    pivot.position.set(visW * (narrow ? 0 : 0.10), narrow ? 0 : visH * 0.04, 0);
+    if (loaded) renderOnce();
+  }
+
+  function tick(now) {
+    rafId = 0;
+    if (!visible) return;
+    if (!lastTime) lastTime = now;
+    var dt = Math.min(0.05, (now - lastTime) / 1000);
+    lastTime = now;
+    var k = 1 - Math.exp(-dt * 4.8);
+    curYaw += (targetYaw - curYaw) * k;
+    curPitch += (targetPitch - curPitch) * k;
+    renderOnce();
+    if (Math.abs(targetYaw - curYaw) > 0.001 || Math.abs(targetPitch - curPitch) > 0.001) {
+      rafId = window.requestAnimationFrame(tick);
+    } else {
+      curYaw = targetYaw;
+      curPitch = targetPitch;
+      renderOnce();
+    }
+  }
+
+  function kick() {
+    if (!loaded || reduceMotion || rafId) return;
+    lastTime = 0;
+    rafId = window.requestAnimationFrame(tick);
+  }
+
+  function onPointer(e) {
+    if (reduceMotion) return;
+    var r = hero.getBoundingClientRect();
+    if (!r.width || !r.height) return;
+    var nx = ((e.clientX - r.left) / r.width) * 2 - 1;
+    var ny = -(((e.clientY - r.top) / r.height) * 2 - 1);
+    nx = Math.max(-1, Math.min(1, nx));
+    ny = Math.max(-1, Math.min(1, ny));
+    targetYaw = baseYaw + nx * Math.PI;
+    targetPitch = basePitch - ny * 0.25;
+    kick();
+  }
+
+  function onLeave() {
+    targetYaw = baseYaw;
+    targetPitch = basePitch;
+    kick();
+  }
+
+  var bin = window.atob(window.__CAMERA_MODEL_B64__);
+  var bytes = new Uint8Array(bin.length);
+  for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+
+  var loader = new THREE.GLTFLoader();
+  if (window.MeshoptDecoder && loader.setMeshoptDecoder) loader.setMeshoptDecoder(window.MeshoptDecoder);
+  loader.parse(bytes.buffer, '', function (gltf) {
+    var model = gltf.scene;
+    var box = new THREE.Box3().setFromObject(model);
+    var center = box.getCenter(new THREE.Vector3());
+    var size = box.getSize(new THREE.Vector3());
+    if (size.y > 0) modelSize.copy(size);
+    model.position.sub(center);
+    model.traverse(function (obj) {
+      if (!obj.isMesh) return;
+      var mats = Array.isArray(obj.material) ? obj.material : [obj.material];
+      mats.forEach(function (m) {
+        if (!m || !m.isMeshStandardMaterial) return;
+        m.metalness = 0.45;
+        m.roughness = 0.5;
+        m.envMapIntensity = 0.85;
+        m.side = THREE.DoubleSide;
+        m.needsUpdate = true;
+      });
+    });
+    pivot.add(model);
+    loaded = true;
+    applyLayout();
+    canvas.classList.add('is-ready');
+    if (!reduceMotion) {
+      hero.addEventListener('pointermove', onPointer, { passive: true });
+      hero.addEventListener('pointerleave', onLeave, { passive: true });
+    }
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        visible = entries[0].isIntersecting;
+        if (!visible) {
+          if (rafId) { window.cancelAnimationFrame(rafId); rafId = 0; }
+        } else if (!reduceMotion) {
+          kick();
+        }
+      }, { threshold: 0.02 }).observe(hero);
+    }
+    if ('ResizeObserver' in window) {
+      new ResizeObserver(function () { applyLayout(); }).observe(hero);
+    }
+  }, function (err) {
+    if (window.console && console.warn) console.warn('Hero 3D model unavailable:', err);
+  });
+
+  window.addEventListener('resize', applyLayout);
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) {
+      if (rafId) { window.cancelAnimationFrame(rafId); rafId = 0; }
+    } else if (visible && !reduceMotion && loaded) {
+      kick();
+    }
+  });
+})();
+</script>
+
+<script>
+(function () {
+  'use strict';
+  var about = document.getElementById('about');
+  if (!about) return;
+  var title = document.getElementById('about-title');
+  function syncMark() {
+    if (!title) return;
+    var h = title.getBoundingClientRect().height;
+    if (h > 0) about.style.setProperty('--mark-height', h.toFixed(2) + 'px');
+  }
+  window.addEventListener('resize', syncMark);
+  window.addEventListener('load', syncMark);
+  if ('ResizeObserver' in window && title) new ResizeObserver(syncMark).observe(title);
+  syncMark();
+  var header = about.querySelector('.section-head');
+  var mark = header ? header.querySelector('.about-mark') : null;
+  var finePointer = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var STORE_KEY = 'portfolio-about-mark-v1';
+  function isDesktopMark() { return finePointer && window.innerWidth > 900; }
+  function clearMarkStyle() {
+    if (!mark) return;
+    mark.style.removeProperty('--mark-x');
+    mark.style.removeProperty('--mark-y');
+  }
+  function applySavedMark() {
+    if (!mark) return;
+    if (!isDesktopMark()) { clearMarkStyle(); return; }
+    try {
+      var raw = window.localStorage.getItem(STORE_KEY);
+      if (!raw) return;
+      var saved = JSON.parse(raw);
+      if (typeof saved.x === 'number' && isFinite(saved.x)) mark.style.setProperty('--mark-x', saved.x.toFixed(2) + '%');
+      if (typeof saved.y === 'number' && isFinite(saved.y)) mark.style.setProperty('--mark-y', saved.y.toFixed(1) + 'px');
+    } catch (err) {}
+  }
+  applySavedMark();
+  window.addEventListener('resize', applySavedMark);
+  if (header && mark && finePointer) {
+    var toast = document.createElement('div');
+    toast.className = 'mark-toast';
+    toast.setAttribute('role', 'status');
+    toast.setAttribute('aria-live', 'polite');
+    document.body.appendChild(toast);
+    var toastTimer = 0;
+    function showMarkToast(text) {
+      toast.textContent = text;
+      toast.classList.add('is-visible');
+      window.clearTimeout(toastTimer);
+      toastTimer = window.setTimeout(function () { toast.classList.remove('is-visible'); }, 2800);
+    }
+    function inMark(e) {
+      var r = mark.getBoundingClientRect();
+      var mx = r.width * 0.03;
+      var my = r.height * 0.12097;
+      return e.clientX >= r.left + mx && e.clientX <= r.right - mx && e.clientY >= r.top + my && e.clientY <= r.bottom - my;
+    }
+    var drag = null;
+    header.addEventListener('pointerdown', function (e) {
+      if (!isDesktopMark() || drag) return;
+      if (e.pointerType !== 'mouse' && e.pointerType !== 'pen') return;
+      if (e.button !== 0 || !inMark(e)) return;
+      var cs = window.getComputedStyle(mark);
+      drag = {
+        id: e.pointerId,
+        startX: e.clientX,
+        startY: e.clientY,
+        right: parseFloat(cs.right) || 0,
+        bottom: parseFloat(cs.getPropertyValue('--mark-y')) || 0,
+        width: header.getBoundingClientRect().width || 1,
+        moved: false
+      };
+      if (header.setPointerCapture) { try { header.setPointerCapture(e.pointerId); } catch (err) {} }
+      header.style.cursor = 'grabbing';
+    });
+    header.addEventListener('pointermove', function (e) {
+      if (!drag) {
+        if (e.pointerType === 'mouse' || e.pointerType === 'pen') header.style.cursor = inMark(e) ? 'grab' : '';
+        return;
+      }
+      if (e.pointerId !== drag.id) return;
+      var dx = e.clientX - drag.startX;
+      var dy = e.clientY - drag.startY;
+      if (!drag.moved) {
+        if (Math.abs(dx) + Math.abs(dy) < 4) return;
+        drag.moved = true;
+        document.body.style.userSelect = 'none';
+        document.body.style.webkitUserSelect = 'none';
+        try { window.getSelection().removeAllRanges(); } catch (err) {}
+        showMarkToast('拖动校标调整位置 · 松手保存，双击恢复默认');
+      }
+      if (e.cancelable) e.preventDefault();
+      var right = drag.right - dx;
+      var bottom = drag.bottom - dy;
+      var pct = Math.max(-50, Math.min(100, (right / drag.width) * 100));
+      mark.style.setProperty('--mark-x', pct.toFixed(2) + '%');
+      mark.style.setProperty('--mark-y', bottom.toFixed(1) + 'px');
+    });
+    function endMarkDrag(e) {
+      if (!drag || (e && e.pointerId !== drag.id)) return;
+      var moved = drag.moved;
+      var id = drag.id;
+      drag = null;
+      if (header.releasePointerCapture) { try { header.releasePointerCapture(id); } catch (err) {} }
+      document.body.style.userSelect = '';
+      document.body.style.webkitUserSelect = '';
+      header.style.cursor = (e && inMark(e)) ? 'grab' : '';
+      if (!moved) return;
+      try {
+        var cs = window.getComputedStyle(mark);
+        var width = header.getBoundingClientRect().width || 1;
+        var sx = (parseFloat(cs.right) || 0) / width * 100;
+        var sy = parseFloat(cs.getPropertyValue('--mark-y')) || 0;
+        window.localStorage.setItem(STORE_KEY, JSON.stringify({ x: sx, y: sy }));
+        showMarkToast('位置已保存到此浏览器 · --mark-x:' + sx.toFixed(1) + '% · --mark-y:' + sy.toFixed(0) + 'px');
+      } catch (err) {
+        showMarkToast('位置已调整（当前浏览器未能持久保存）');
+      }
+    }
+    header.addEventListener('pointerup', endMarkDrag);
+    header.addEventListener('pointercancel', endMarkDrag);
+    header.addEventListener('pointerleave', function () { if (!drag) header.style.cursor = ''; });
+    header.addEventListener('dblclick', function (e) {
+      if (!isDesktopMark() || !inMark(e)) return;
+      mark.style.removeProperty('--mark-x');
+      mark.style.removeProperty('--mark-y');
+      try { window.localStorage.removeItem(STORE_KEY); } catch (err) {}
+      showMarkToast('已恢复默认位置');
+    });
+  }
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) {
+    about.style.setProperty('--mark-reveal', '1');
+    return;
+  }
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var rect = about.getBoundingClientRect();
+    var vh = window.innerHeight || document.documentElement.clientHeight || 1;
+    var start = vh * 0.9;
+    var end = vh * 0.22;
+    var p = (start - rect.top) / Math.max(1, start - end);
+    p = Math.max(0, Math.min(1, p));
+    about.style.setProperty('--mark-reveal', p.toFixed(3));
+  }
+  function requestUpdate() {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(update);
+    }
+  }
+  window.addEventListener('scroll', requestUpdate, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ------------------------------------------------------------
+     视频源文件配置（可选）
+     把 mp4 / webm 放进 assets/video/，在下面填入相对路径即可：
+     页面会优先在弹层里播放本地视频；留空则走原本的外链。
+     ------------------------------------------------------------ */
+  var VIDEOS = {
+    hongxiao: '',   // 例如 'assets/video/hongxiao.mp4'
+    cunpi:    '',
+    zaodian:  '',
+    shijian:  '',
+    cats:     ''
+  };
+
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- mobile nav ---------- */
+  var globalnav = document.getElementById('globalnav');
+  var navToggle = globalnav ? globalnav.querySelector('.nav-toggle') : null;
+  var globalLinks = document.getElementById('globalLinks');
+  function setMenu(open) {
+    if (!globalnav || !navToggle) return;
+    globalnav.classList.toggle('is-open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.querySelector('span').textContent = open ? '－' : '＋';
+  }
+  if (navToggle) {
+    navToggle.addEventListener('click', function () {
+      setMenu(!globalnav.classList.contains('is-open'));
+    });
+  }
+  if (globalLinks) {
+    globalLinks.addEventListener('click', function (e) {
+      if (e.target.closest('a')) setMenu(false);
+    });
+  }
+
+  /* ---------- scroll reveal ---------- */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if (!('IntersectionObserver' in window) || reduceMotion) {
+    revealEls.forEach(function (el) { el.classList.add('is-in'); });
+  } else {
+    var revealObserver = new IntersectionObserver(function (entries, obs) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-in');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
+    revealEls.forEach(function (el) { revealObserver.observe(el); });
+  }
+
+  /* ---------- active nav link ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.global-links a'));
+  var sectionIds = navLinks.map(function (a) { return a.getAttribute('href').slice(1); });
+  var activeTick = false;
+  function updateActiveNav() {
+    activeTick = false;
+    var probe = (window.scrollY || window.pageYOffset) + 110;
+    var current = '';
+    sectionIds.forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el && el.offsetTop <= probe) current = id;
+    });
+    navLinks.forEach(function (a) {
+      var on = a.getAttribute('href') === '#' + current;
+      a.classList.toggle('is-active', on);
+      if (on) { a.setAttribute('aria-current', 'true'); } else { a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', function () {
+    if (!activeTick) { activeTick = true; window.requestAnimationFrame(updateActiveNav); }
+  }, { passive: true });
+  window.addEventListener('resize', updateActiveNav);
+  updateActiveNav();
+
+  /* ---------- horizontal scroller ---------- */
+  document.querySelectorAll('[data-scroller-prev], [data-scroller-next]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var wrap = btn.closest('.scroller-wrap');
+      var scroller = wrap ? wrap.querySelector('[data-scroller]') : null;
+      if (!scroller) return;
+      var dir = btn.hasAttribute('data-scroller-next') ? 1 : -1;
+      scroller.scrollBy({ left: dir * Math.max(280, scroller.clientWidth * 0.8), behavior: reduceMotion ? 'auto' : 'smooth' });
+    });
+  });
+
+  /* ---------- focus trap helper ---------- */
+  function focusables(container) {
+    return Array.prototype.slice.call(container.querySelectorAll(
+      'button:not([disabled]):not([hidden]), a[href]:not([hidden]), video[controls], [tabindex]:not([tabindex="-1"])'
+    )).filter(function (el) { return el.offsetParent !== null || el === document.activeElement; });
+  }
+  function trapTab(e, container) {
+    if (e.key !== 'Tab') return;
+    var list = focusables(container);
+    if (!list.length) return;
+    var first = list[0], last = list[list.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  }
+
+  /* ---------- lightbox ---------- */
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lbImg');
+  var lbCaption = document.getElementById('lbCaption');
+  var lbCount = document.getElementById('lbCount');
+  var lbPrev = lb.querySelector('[data-lb-prev]');
+  var lbNext = lb.querySelector('[data-lb-next]');
+  var lbClose = lb.querySelector('[data-lb-close]');
+  var lbItems = Array.prototype.slice.call(document.querySelectorAll('a[data-lightbox]'));
+  var lbGroup = [], lbIndex = 0, lbLastFocus = null;
+
+  function renderLightbox() {
+    var el = lbGroup[lbIndex];
+    if (!el) return;
+    var src = el.getAttribute('href');
+    var caption = el.getAttribute('data-caption') || '';
+    lbImg.src = src;
+    lbImg.alt = caption || '作品大图';
+    lbCaption.textContent = caption;
+    lbCaption.hidden = !caption;
+    lbCount.textContent = lbGroup.length > 1 ? (lbIndex + 1) + ' / ' + lbGroup.length : '';
+    lbPrev.hidden = lbNext.hidden = lbGroup.length < 2;
+    lbPrev.disabled = lbIndex === 0;
+    lbNext.disabled = lbIndex === lbGroup.length - 1;
+    // preload neighbours
+    [lbGroup[lbIndex + 1], lbGroup[lbIndex - 1]].forEach(function (n) {
+      if (n) { var i = new Image(); i.src = n.getAttribute('href'); }
+    });
+  }
+  function openLightbox(el) {
+    var groupKey = el.getAttribute('data-group');
+    lbGroup = groupKey ? lbItems.filter(function (x) { return x.getAttribute('data-group') === groupKey; }) : [el];
+    lbIndex = Math.max(0, lbGroup.indexOf(el));
+    lbLastFocus = document.activeElement;
+    renderLightbox();
+    lb.hidden = false;
+    document.body.style.overflow = 'hidden';
+    lbClose.focus();
+  }
+  function closeLightbox() {
+    lb.hidden = true;
+    lbImg.removeAttribute('src');
+    lbImg.removeAttribute('alt');
+    document.body.style.overflow = '';
+    if (lbLastFocus && lbLastFocus.focus) lbLastFocus.focus();
+  }
+  function stepLightbox(dir) {
+    var n = lbIndex + dir;
+    if (n < 0 || n >= lbGroup.length) return;
+    lbIndex = n;
+    renderLightbox();
+  }
+  lbItems.forEach(function (el) {
+    el.addEventListener('click', function (e) {
+      // keep default open in a new tab with modifier keys
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      openLightbox(el);
+    });
+  });
+  lbClose.addEventListener('click', closeLightbox);
+  lbPrev.addEventListener('click', function () { stepLightbox(-1); });
+  lbNext.addEventListener('click', function () { stepLightbox(1); });
+  lb.addEventListener('click', function (e) {
+    if (e.target === lb) closeLightbox();
+  });
+
+  /* ---------- video modal ---------- */
+  var videoModal = document.getElementById('videoModal');
+  var videoPlayer = document.getElementById('videoPlayer');
+  var videoTitle = document.getElementById('videoTitle');
+  var videoClose = videoModal.querySelector('[data-video-close]');
+  var videoLastFocus = null;
+
+  function openVideo(src, title, poster) {
+    videoLastFocus = document.activeElement;
+    videoTitle.textContent = title || '';
+    videoPlayer.src = src;
+    if (poster) { videoPlayer.setAttribute('poster', poster); } else { videoPlayer.removeAttribute('poster'); }
+    videoModal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    videoClose.focus();
+    var p = videoPlayer.play();
+    if (p && p.catch) p.catch(function () {});
+  }
+  function closeVideo() {
+    videoPlayer.pause();
+    videoPlayer.removeAttribute('src');
+    videoPlayer.load();
+    videoModal.hidden = true;
+    document.body.style.overflow = '';
+    if (videoLastFocus && videoLastFocus.focus) videoLastFocus.focus();
+  }
+  videoClose.addEventListener('click', closeVideo);
+  videoModal.addEventListener('click', function (e) {
+    if (e.target === videoModal) closeVideo();
+  });
+  document.querySelectorAll('.js-watch').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var id = a.getAttribute('data-video-id');
+      var src = id && VIDEOS[id];
+      if (!src) return;               // 没有配置本地视频：保持外链行为
+      e.preventDefault();
+      openVideo(src, a.getAttribute('data-video-title'), a.getAttribute('data-video-poster'));
+    });
+  });
+
+  /* ---------- keyboard ---------- */
+  document.addEventListener('keydown', function (e) {
+    if (!lb.hidden) {
+      if (e.key === 'Escape') { closeLightbox(); return; }
+      if (e.key === 'ArrowLeft') { stepLightbox(-1); return; }
+      if (e.key === 'ArrowRight') { stepLightbox(1); return; }
+      trapTab(e, lb);
+    } else if (!videoModal.hidden) {
+      if (e.key === 'Escape') { closeVideo(); return; }
+      trapTab(e, videoModal);
+    } else if (e.key === 'Escape' && globalnav && globalnav.classList.contains('is-open')) {
+      setMenu(false);
+      navToggle.focus();
+    }
+  });
+})();
+</script>
+</body>
+</html>
